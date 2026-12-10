@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "underborough",
+  "version": "${version}",
+  "name": "The Underborough",
+  "description": "Discover a hidden neighborhood beneath village bells.",
+  "authors": ["Underborough Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.underborough.Underborough"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
